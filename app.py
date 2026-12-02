@@ -6,5 +6,5 @@ def is_prime(num):
             return False
     return True
 
-print(is_prime(11))  # Output: True
-print(is_prime(15))  # Output: False
+print(is_prime(11))  
+print(is_prime(15))  
